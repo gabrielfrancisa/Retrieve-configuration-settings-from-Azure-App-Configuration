@@ -1,0 +1,2 @@
+# Retrieve-configuration-settings-from-Azure-App-Configuration
+This Project, I create an Azure App Configuration resource, store configuration settings using Azure CLI, and build a .NET console application that uses the ConfigurationBuilder to retrieve configuration values. I learnt how to organize settings with hierarchical keys and authenticate my application to access cloud-based configuration data.
